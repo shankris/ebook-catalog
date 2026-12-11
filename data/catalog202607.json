@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-11T02:08:41.950Z",
-    "booksAdded": 5,
+    "lastUpdated": "2026-12-11T02:14:19.289Z",
+    "booksAdded": 0,
     "booksDeleted": 0,
-    "netChange": 5,
-    "totalBooks": 5315,
-    "totalSizeBytes": 40063088416,
-    "totalSizeMB": "38207.14",
-    "totalSizeGB": "37.31",
-    "totalSizeGBDecimal": "40.06"
+    "netChange": 0,
+    "totalBooks": 5311,
+    "totalSizeBytes": 40037509897,
+    "totalSizeMB": "38182.74",
+    "totalSizeGB": "37.29",
+    "totalSizeGBDecimal": "40.04"
   },
   "summary": {
     "authors": [
@@ -316,11 +316,11 @@
       },
       {
         "name": "Italian Language Study",
-        "count": 302
+        "count": 301
       },
       {
         "name": "Japanese Language Study",
-        "count": 102
+        "count": 101
       },
       {
         "name": "JavaScript",
@@ -336,7 +336,7 @@
       },
       {
         "name": "Language Study",
-        "count": 27
+        "count": 26
       },
       {
         "name": "Languages",
@@ -412,7 +412,7 @@
       },
       {
         "name": "Self-Help",
-        "count": 396
+        "count": 395
       },
       {
         "name": "Spanish Language Study",
@@ -85167,33 +85167,6 @@
       "description": ""
     },
     {
-      "id": "20261130-062425-2044",
-      "isbn": "",
-      "filename": "La Pratique Courante De Litalien (Baffi, Sandro).pdf",
-      "subTitle": "",
-      "filepath": "ebooks/Languages/Italian/B1/La Pratique Courante De Litalien (Baffi, Sandro).pdf",
-      "author": "",
-      "publisher": "",
-      "series": "",
-      "format": "pdf",
-      "filesize": 10177920,
-      "filesizeMB": "9.71",
-      "publishDate": "",
-      "createdAt": "2026-11-28T01:07:09.082Z",
-      "modifiedAt": "2026-11-28T01:07:20.990Z",
-      "scanDate": "2026-11-30T00:54:27.178Z",
-      "category": "Italian Language Study",
-      "subCat": "",
-      "subSubCat": "",
-      "tags": "",
-      "favorite": false,
-      "rating": null,
-      "coverImage": "covers/Languages/Italian/B1/20261130-062425-2044.jpg",
-      "language": "",
-      "pageCount": 0,
-      "description": ""
-    },
-    {
       "id": "20261211-071907-9561",
       "isbn": "",
       "filename": "Le Lexique Italien Pour Les Nuls (Mery Martinelli [Martinelli, Mery]).epub",
@@ -90081,33 +90054,6 @@
       "description": ""
     },
     {
-      "id": "20261211-071919-7281",
-      "isbn": "",
-      "filename": "Learning Japanese Through Dialogues 6 Business (Clay Boutwell Yumi Boutwell).epub",
-      "subTitle": "",
-      "filepath": "ebooks/Languages/Japanese/B1/Learning Japanese Through Dialogues 6 Business (Clay Boutwell Yumi Boutwell).epub",
-      "author": "",
-      "publisher": "",
-      "series": "",
-      "format": "epub",
-      "filesize": 975417,
-      "filesizeMB": "0.93",
-      "publishDate": "",
-      "createdAt": "2026-12-09T23:22:51.835Z",
-      "modifiedAt": "2026-12-09T23:22:55.413Z",
-      "scanDate": "2026-12-11T01:49:19.364Z",
-      "category": "Japanese Language Study",
-      "subCat": "",
-      "subSubCat": "",
-      "tags": "",
-      "favorite": false,
-      "rating": null,
-      "coverImage": "covers/Languages/Japanese/B1/20261211-071919-7281.jpg",
-      "language": "",
-      "pageCount": 0,
-      "description": ""
-    },
-    {
       "id": "20260805-111033-9508",
       "isbn": "",
       "filename": "Making Sense of Japanese Grammar (Zelijko Cipris).pdf",
@@ -91534,33 +91480,6 @@
       "favorite": false,
       "rating": null,
       "coverImage": "covers/Languages/Other/20260717-214520-6499.jpg",
-      "language": "",
-      "pageCount": 0,
-      "description": ""
-    },
-    {
-      "id": "20261018-080046-4090",
-      "isbn": "",
-      "filename": "Teach English with Ai a Practical Guide (Mark Fraser).pdf",
-      "subTitle": "",
-      "filepath": "ebooks/Languages/Other/Teach English with Ai a Practical Guide (Mark Fraser).pdf",
-      "author": "",
-      "publisher": "",
-      "series": "",
-      "format": "pdf",
-      "filesize": 870414,
-      "filesizeMB": "0.83",
-      "publishDate": "",
-      "createdAt": "2026-10-16T00:50:43.144Z",
-      "modifiedAt": "2026-10-16T00:50:46.544Z",
-      "scanDate": "2026-10-18T02:30:47.292Z",
-      "category": "Language Study",
-      "subCat": "",
-      "subSubCat": "",
-      "tags": "",
-      "favorite": false,
-      "rating": null,
-      "coverImage": "covers/Languages/Other/20261018-080046-4090.jpg",
       "language": "",
       "pageCount": 0,
       "description": ""
@@ -130179,33 +130098,6 @@
       "favorite": false,
       "rating": null,
       "coverImage": "covers/Self-Help/20261211-071948-6860.jpg",
-      "language": "",
-      "pageCount": 0,
-      "description": ""
-    },
-    {
-      "id": "20260810-080904-7954",
-      "isbn": "",
-      "filename": "Essentialism the disciplined pursuit of less (McKeown, Greg, author).pdf",
-      "subTitle": "",
-      "filepath": "ebooks/Self-Help/Essentialism the disciplined pursuit of less (McKeown, Greg, author).pdf",
-      "author": "",
-      "publisher": "",
-      "series": "",
-      "format": "pdf",
-      "filesize": 13554768,
-      "filesizeMB": "12.93",
-      "publishDate": "",
-      "createdAt": "2026-08-10T01:44:26.124Z",
-      "modifiedAt": "2026-08-10T01:44:57.628Z",
-      "scanDate": "2026-08-10T02:39:08.665Z",
-      "category": "Self-Help",
-      "subCat": "",
-      "subSubCat": "",
-      "tags": "",
-      "favorite": false,
-      "rating": null,
-      "coverImage": "covers/Self-Help/20260810-080904-7954.jpg",
       "language": "",
       "pageCount": 0,
       "description": ""
